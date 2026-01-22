@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cielo (más suave) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#FFBFEFFF"
+                android:centerColor="#FF86CCFF"
+                android:endColor="#FF3B8BC8"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Oscurecimiento hacia espacio (su alpha se anima en runtime) -->
+    <item android:id="@+id/space_overlay">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#00010A1F"
+                android:centerColor="#66010A1F"
+                android:endColor="#FF020615"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Cohete como parte del background -->
+    <!-- Nota: reducimos tamaño y lo colocamos más abajo para que entre completo en pantalla -->
+    <item
+        android:id="@+id/rocket_layer"
+        android:width="140dp"
+        android:height="170dp"
+        android:gravity="bottom|center_horizontal"
+        android:bottom="92dp">
+        <bitmap
+            android:src="@drawable/cohete"
+            android:gravity="center"
+            android:tileMode="disabled" />
+    </item>
+
+    <!-- Llama como parte del background -->
+    <!-- Reducida y más cerca de la tobera -->
+    <item
+        android:id="@+id/flame_layer"
+        android:width="70dp"
+        android:height="70dp"
+        android:gravity="bottom|center_horizontal"
+        android:bottom="52dp">
+        <bitmap
+            android:src="@drawable/llama_cohete"
+            android:gravity="center"
+            android:tileMode="disabled" />
+    </item>
+
+</layer-list>

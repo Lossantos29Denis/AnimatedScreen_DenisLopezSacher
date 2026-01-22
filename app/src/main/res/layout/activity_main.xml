@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    tools:context=".MainActivity">
+
+    <!-- Fondo -->
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@null"
+        tools:ignore="ContentDescription"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_launch"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Nubes -->
+    <ImageView
+        android:id="@+id/cloudsImage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@null"
+        tools:ignore="ContentDescription"
+        android:alpha="0.85"
+        android:scaleType="centerCrop"
+        android:src="@drawable/clouds_tile"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Cohete + llama como views (no parte del background) -->
+    <FrameLayout
+        android:id="@+id/rocketContainer"
+        android:layout_width="220dp"
+        android:layout_height="360dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:id="@+id/rocket_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="64dp"
+            android:contentDescription="@string/app_name"
+            android:rotation="90"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cohete" />
+
+        <ImageView
+            android:id="@+id/flameImage"
+            android:layout_width="96dp"
+            android:layout_height="120dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="8dp"
+            android:contentDescription="@string/app_name"
+            android:rotation="90"
+            android:scaleType="fitCenter"
+            android:src="@drawable/llama_cohete" />
+
+    </FrameLayout>
+
+    <!-- Extra: AnimatedVectorDrawable decorativo (ejemplo del código que pasaste) -->
+    <ImageView
+        android:id="@+id/vectorIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:contentDescription="@null"
+        tools:ignore="ContentDescription"
+        android:src="@drawable/animated_vectordrawable"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_margin="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

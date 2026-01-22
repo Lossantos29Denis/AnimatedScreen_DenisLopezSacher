@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo transparente (tile grande) -->
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="480dp" android:height="480dp" />
+            <solid android:color="#00000000" />
+        </shape>
+    </item>
+
+    <!-- Nube 1 -->
+    <item android:left="40dp" android:top="60dp">
+        <shape android:shape="oval">
+            <size android:width="180dp" android:height="90dp" />
+            <solid android:color="#66FFFFFF" />
+        </shape>
+    </item>
+    <item android:left="120dp" android:top="40dp">
+        <shape android:shape="oval">
+            <size android:width="220dp" android:height="110dp" />
+            <solid android:color="#66FFFFFF" />
+        </shape>
+    </item>
+    <item android:left="220dp" android:top="70dp">
+        <shape android:shape="oval">
+            <size android:width="170dp" android:height="80dp" />
+            <solid android:color="#66FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Nube 2 -->
+    <item android:left="60dp" android:top="260dp">
+        <shape android:shape="oval">
+            <size android:width="210dp" android:height="100dp" />
+            <solid android:color="#55FFFFFF" />
+        </shape>
+    </item>
+    <item android:left="180dp" android:top="240dp">
+        <shape android:shape="oval">
+            <size android:width="240dp" android:height="120dp" />
+            <solid android:color="#55FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Nube 3 (pequeña) -->
+    <item android:left="300dp" android:top="360dp">
+        <shape android:shape="oval">
+            <size android:width="140dp" android:height="70dp" />
+            <solid android:color="#44FFFFFF" />
+        </shape>
+    </item>
+
+</layer-list>
